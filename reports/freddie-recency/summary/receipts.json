@@ -1,0 +1,663 @@
+{
+  "2017": {
+    "training": {
+      "year": 2017,
+      "report_cap": "2017-05",
+      "protocol_sha256": "cc70e266ccb8a45c350a7603229f0b38cebce7d5655c99df4f2dcda6ca359d4b",
+      "runner_sha256": "a0671f674498e39a3bad4d165970f95a7547ce87364dd83d7d21f08e28a82514",
+      "trainer_sha256": "2bfd46542d68c7f57a1cf4970fd528ccd419166dd676273e203dc2ad84ef205b",
+      "loader_sha256": "57c7efa1b0b80e5c471dbd6f2d97ffa2e7d88081b291ece56331f2c04f85023f",
+      "models": {
+        "old": {
+          "train_n": 18000,
+          "val_n": 3000,
+          "train_default": 183,
+          "train_prepay": 6954,
+          "train_start": "2010-07-01",
+          "train_end": "2011-03-01",
+          "val_start": "2011-04-01",
+          "val_end": "2011-06-01",
+          "epochs": 17,
+          "month_quotas": {
+            "2010-07": {
+              "pool": 3454,
+              "sample": 2000
+            },
+            "2010-08": {
+              "pool": 4021,
+              "sample": 2000
+            },
+            "2010-09": {
+              "pool": 3111,
+              "sample": 2000
+            },
+            "2010-10": {
+              "pool": 3864,
+              "sample": 2000
+            },
+            "2010-11": {
+              "pool": 4078,
+              "sample": 2000
+            },
+            "2010-12": {
+              "pool": 3658,
+              "sample": 2000
+            },
+            "2011-01": {
+              "pool": 3659,
+              "sample": 2000
+            },
+            "2011-02": {
+              "pool": 3587,
+              "sample": 2000
+            },
+            "2011-03": {
+              "pool": 4777,
+              "sample": 2000
+            },
+            "2011-04": {
+              "pool": 3311,
+              "sample": 1000
+            },
+            "2011-05": {
+              "pool": 3182,
+              "sample": 1000
+            },
+            "2011-06": {
+              "pool": 3524,
+              "sample": 1000
+            }
+          },
+          "model_sha256": "41843c29eda5f17bcfe86e9855bf99aef0a13ede36ef6f5644641f37b2f2742b"
+        },
+        "recent": {
+          "train_n": 18000,
+          "val_n": 3000,
+          "train_default": 155,
+          "train_prepay": 4677,
+          "train_start": "2013-07-01",
+          "train_end": "2014-03-01",
+          "val_start": "2014-04-01",
+          "val_end": "2014-06-01",
+          "epochs": 20,
+          "month_quotas": {
+            "2013-07": {
+              "pool": 3939,
+              "sample": 2000
+            },
+            "2013-08": {
+              "pool": 3585,
+              "sample": 2000
+            },
+            "2013-09": {
+              "pool": 4338,
+              "sample": 2000
+            },
+            "2013-10": {
+              "pool": 3505,
+              "sample": 2000
+            },
+            "2013-11": {
+              "pool": 2711,
+              "sample": 2000
+            },
+            "2013-12": {
+              "pool": 3503,
+              "sample": 2000
+            },
+            "2014-01": {
+              "pool": 3561,
+              "sample": 2000
+            },
+            "2014-02": {
+              "pool": 3773,
+              "sample": 2000
+            },
+            "2014-03": {
+              "pool": 3375,
+              "sample": 2000
+            },
+            "2014-04": {
+              "pool": 3232,
+              "sample": 1000
+            },
+            "2014-05": {
+              "pool": 4509,
+              "sample": 1000
+            },
+            "2014-06": {
+              "pool": 3340,
+              "sample": 1000
+            }
+          },
+          "model_sha256": "a3bc637ea0394eb9c00343f9916fd3811ef37be95c2e3d3da505ba435b98c8d8"
+        }
+      }
+    },
+    "test": {
+      "archive": {
+        "archive_sha256": "de74a5bdda8d8a72b64709c75aec22c08fdc2b8e16d71b52f90e2e9818431834",
+        "widths": [
+          31,
+          35
+        ],
+        "origination_n": 50000,
+        "target_entry_n": 33968,
+        "eligible_age0_n": 30799,
+        "included_n": 30793,
+        "end_of_file_month": "202606",
+        "excluded_reasons": {
+          "conflicting_events": 6
+        },
+        "events": {
+          "0": 18193,
+          "2": 11286,
+          "1": 1314
+        }
+      },
+      "model_sha256": {
+        "old": "41843c29eda5f17bcfe86e9855bf99aef0a13ede36ef6f5644641f37b2f2742b",
+        "recent": "a3bc637ea0394eb9c00343f9916fd3811ef37be95c2e3d3da505ba435b98c8d8"
+      },
+      "metrics_sha256": "8aec8e48f6f2567b7069bad6757312a7b70b6873072bf703bc4317b1bd776269",
+      "comparison_sha256": "ee98e5babfedecf4621e1703f3379c122b9befb1aaeab33060aa45214b22c265",
+      "float64_normalized_monthly_probabilities": true,
+      "normalization_runner_sha256": "7de31fb6dd32c358b31530f2fc835831177cd57f423332107b0e7c3ed835510f"
+    }
+  },
+  "2018": {
+    "training": {
+      "year": 2018,
+      "report_cap": "2018-05",
+      "protocol_sha256": "cc70e266ccb8a45c350a7603229f0b38cebce7d5655c99df4f2dcda6ca359d4b",
+      "runner_sha256": "a0671f674498e39a3bad4d165970f95a7547ce87364dd83d7d21f08e28a82514",
+      "trainer_sha256": "2bfd46542d68c7f57a1cf4970fd528ccd419166dd676273e203dc2ad84ef205b",
+      "loader_sha256": "57c7efa1b0b80e5c471dbd6f2d97ffa2e7d88081b291ece56331f2c04f85023f",
+      "models": {
+        "old": {
+          "train_n": 18000,
+          "val_n": 3000,
+          "train_default": 156,
+          "train_prepay": 5699,
+          "train_start": "2011-07-01",
+          "train_end": "2012-03-01",
+          "val_start": "2012-04-01",
+          "val_end": "2012-06-01",
+          "epochs": 23,
+          "month_quotas": {
+            "2011-07": {
+              "pool": 3313,
+              "sample": 2000
+            },
+            "2011-08": {
+              "pool": 4112,
+              "sample": 2000
+            },
+            "2011-09": {
+              "pool": 3163,
+              "sample": 2000
+            },
+            "2011-10": {
+              "pool": 3455,
+              "sample": 2000
+            },
+            "2011-11": {
+              "pool": 4397,
+              "sample": 2000
+            },
+            "2011-12": {
+              "pool": 3938,
+              "sample": 2000
+            },
+            "2012-01": {
+              "pool": 3445,
+              "sample": 2000
+            },
+            "2012-02": {
+              "pool": 3685,
+              "sample": 2000
+            },
+            "2012-03": {
+              "pool": 3517,
+              "sample": 2000
+            },
+            "2012-04": {
+              "pool": 3901,
+              "sample": 1000
+            },
+            "2012-05": {
+              "pool": 3628,
+              "sample": 1000
+            },
+            "2012-06": {
+              "pool": 3637,
+              "sample": 1000
+            }
+          },
+          "model_sha256": "2e2db48582a3333113ec4447cf4af84c63b8599c9f251d27fa09690e90e72499"
+        },
+        "recent": {
+          "train_n": 18000,
+          "val_n": 3000,
+          "train_default": 153,
+          "train_prepay": 5679,
+          "train_start": "2014-07-01",
+          "train_end": "2015-03-01",
+          "val_start": "2015-04-01",
+          "val_end": "2015-06-01",
+          "epochs": 15,
+          "month_quotas": {
+            "2014-07": {
+              "pool": 3437,
+              "sample": 2000
+            },
+            "2014-08": {
+              "pool": 3992,
+              "sample": 2000
+            },
+            "2014-09": {
+              "pool": 3591,
+              "sample": 2000
+            },
+            "2014-10": {
+              "pool": 3598,
+              "sample": 2000
+            },
+            "2014-11": {
+              "pool": 3545,
+              "sample": 2000
+            },
+            "2014-12": {
+              "pool": 3572,
+              "sample": 2000
+            },
+            "2015-01": {
+              "pool": 3519,
+              "sample": 2000
+            },
+            "2015-02": {
+              "pool": 3541,
+              "sample": 2000
+            },
+            "2015-03": {
+              "pool": 2782,
+              "sample": 2000
+            },
+            "2015-04": {
+              "pool": 3595,
+              "sample": 1000
+            },
+            "2015-05": {
+              "pool": 4642,
+              "sample": 1000
+            },
+            "2015-06": {
+              "pool": 3865,
+              "sample": 1000
+            }
+          },
+          "model_sha256": "e2139e9b777b68ef4ebb9ae81dfb375ffd9c698779b4679438d4c853073154d0"
+        }
+      }
+    },
+    "test": {
+      "archive": {
+        "archive_sha256": "436616d0e628b85572fbaba144b2ce2c26e92cee6940116f9ebaf1e611aeb284",
+        "widths": [
+          31,
+          35
+        ],
+        "origination_n": 50000,
+        "target_entry_n": 33350,
+        "eligible_age0_n": 29488,
+        "included_n": 29486,
+        "end_of_file_month": "202606",
+        "excluded_reasons": {
+          "conflicting_events": 1,
+          "no_complete_observation": 1
+        },
+        "events": {
+          "2": 19685,
+          "0": 8456,
+          "1": 1345
+        }
+      },
+      "model_sha256": {
+        "old": "2e2db48582a3333113ec4447cf4af84c63b8599c9f251d27fa09690e90e72499",
+        "recent": "e2139e9b777b68ef4ebb9ae81dfb375ffd9c698779b4679438d4c853073154d0"
+      },
+      "metrics_sha256": "3a8bd6ea2a3d47e45498ca2c96f7fc10e686b8a58862b8b962de9faadece1f64",
+      "comparison_sha256": "528a47d9af2a39b8393a6b84ad9f51b5fa7dbc0c967dc4957ececeff300adf51",
+      "float64_normalized_monthly_probabilities": true,
+      "normalization_runner_sha256": "7de31fb6dd32c358b31530f2fc835831177cd57f423332107b0e7c3ed835510f"
+    }
+  },
+  "2019": {
+    "training": {
+      "year": 2019,
+      "report_cap": "2019-05",
+      "protocol_sha256": "cc70e266ccb8a45c350a7603229f0b38cebce7d5655c99df4f2dcda6ca359d4b",
+      "runner_sha256": "a0671f674498e39a3bad4d165970f95a7547ce87364dd83d7d21f08e28a82514",
+      "trainer_sha256": "2bfd46542d68c7f57a1cf4970fd528ccd419166dd676273e203dc2ad84ef205b",
+      "loader_sha256": "57c7efa1b0b80e5c471dbd6f2d97ffa2e7d88081b291ece56331f2c04f85023f",
+      "models": {
+        "old": {
+          "train_n": 18000,
+          "val_n": 3000,
+          "train_default": 162,
+          "train_prepay": 2794,
+          "train_start": "2012-07-01",
+          "train_end": "2013-03-01",
+          "val_start": "2013-04-01",
+          "val_end": "2013-06-01",
+          "epochs": 21,
+          "month_quotas": {
+            "2012-07": {
+              "pool": 3766,
+              "sample": 2000
+            },
+            "2012-08": {
+              "pool": 3478,
+              "sample": 2000
+            },
+            "2012-09": {
+              "pool": 3238,
+              "sample": 2000
+            },
+            "2012-10": {
+              "pool": 3476,
+              "sample": 2000
+            },
+            "2012-11": {
+              "pool": 3792,
+              "sample": 2000
+            },
+            "2012-12": {
+              "pool": 3936,
+              "sample": 2000
+            },
+            "2013-01": {
+              "pool": 3112,
+              "sample": 2000
+            },
+            "2013-02": {
+              "pool": 3693,
+              "sample": 2000
+            },
+            "2013-03": {
+              "pool": 3704,
+              "sample": 2000
+            },
+            "2013-04": {
+              "pool": 3669,
+              "sample": 1000
+            },
+            "2013-05": {
+              "pool": 3526,
+              "sample": 1000
+            },
+            "2013-06": {
+              "pool": 3585,
+              "sample": 1000
+            }
+          },
+          "model_sha256": "6a440fad74430ccc3f518e30425d13fcaac489a5691ea56842194577f7e4c93c"
+        },
+        "recent": {
+          "train_n": 18000,
+          "val_n": 3000,
+          "train_default": 176,
+          "train_prepay": 4522,
+          "train_start": "2015-07-01",
+          "train_end": "2016-03-01",
+          "val_start": "2016-04-01",
+          "val_end": "2016-06-01",
+          "epochs": 30,
+          "month_quotas": {
+            "2015-07": {
+              "pool": 3649,
+              "sample": 2000
+            },
+            "2015-08": {
+              "pool": 3417,
+              "sample": 2000
+            },
+            "2015-09": {
+              "pool": 3688,
+              "sample": 2000
+            },
+            "2015-10": {
+              "pool": 3628,
+              "sample": 2000
+            },
+            "2015-11": {
+              "pool": 3632,
+              "sample": 2000
+            },
+            "2015-12": {
+              "pool": 4004,
+              "sample": 2000
+            },
+            "2016-01": {
+              "pool": 3269,
+              "sample": 2000
+            },
+            "2016-02": {
+              "pool": 3634,
+              "sample": 2000
+            },
+            "2016-03": {
+              "pool": 3186,
+              "sample": 2000
+            },
+            "2016-04": {
+              "pool": 3396,
+              "sample": 1000
+            },
+            "2016-05": {
+              "pool": 4652,
+              "sample": 1000
+            },
+            "2016-06": {
+              "pool": 3532,
+              "sample": 1000
+            }
+          },
+          "model_sha256": "753583347552b219601ab477cf3f81eb2932ca3f2bcd4af994ba6fe5fa5a0c40"
+        }
+      }
+    },
+    "test": {
+      "archive": {
+        "archive_sha256": "e943fe71352c414a3efd8b039a78689af0ffd422ab7a8e23423f5957918b9707",
+        "widths": [
+          31,
+          35
+        ],
+        "origination_n": 50000,
+        "target_entry_n": 33634,
+        "eligible_age0_n": 30647,
+        "included_n": 30647,
+        "end_of_file_month": "202606",
+        "excluded_reasons": {},
+        "events": {
+          "2": 17698,
+          "0": 11499,
+          "1": 1450
+        }
+      },
+      "model_sha256": {
+        "old": "6a440fad74430ccc3f518e30425d13fcaac489a5691ea56842194577f7e4c93c",
+        "recent": "753583347552b219601ab477cf3f81eb2932ca3f2bcd4af994ba6fe5fa5a0c40"
+      },
+      "metrics_sha256": "901246b870edb72ceccbf29e260b109f737cbc5e6336e11bda4ee50d85ee4792",
+      "comparison_sha256": "aa700ddc9b570c92beca662a539783a85fef88062a37f422587fe68de85dcd19",
+      "float64_normalized_monthly_probabilities": true,
+      "normalization_runner_sha256": "7de31fb6dd32c358b31530f2fc835831177cd57f423332107b0e7c3ed835510f"
+    }
+  },
+  "2020": {
+    "training": {
+      "year": 2020,
+      "report_cap": "2020-05",
+      "protocol_sha256": "cc70e266ccb8a45c350a7603229f0b38cebce7d5655c99df4f2dcda6ca359d4b",
+      "runner_sha256": "a0671f674498e39a3bad4d165970f95a7547ce87364dd83d7d21f08e28a82514",
+      "trainer_sha256": "2bfd46542d68c7f57a1cf4970fd528ccd419166dd676273e203dc2ad84ef205b",
+      "loader_sha256": "57c7efa1b0b80e5c471dbd6f2d97ffa2e7d88081b291ece56331f2c04f85023f",
+      "models": {
+        "old": {
+          "train_n": 18000,
+          "val_n": 3000,
+          "train_default": 155,
+          "train_prepay": 4677,
+          "train_start": "2013-07-01",
+          "train_end": "2014-03-01",
+          "val_start": "2014-04-01",
+          "val_end": "2014-06-01",
+          "epochs": 20,
+          "month_quotas": {
+            "2013-07": {
+              "pool": 3939,
+              "sample": 2000
+            },
+            "2013-08": {
+              "pool": 3585,
+              "sample": 2000
+            },
+            "2013-09": {
+              "pool": 4338,
+              "sample": 2000
+            },
+            "2013-10": {
+              "pool": 3505,
+              "sample": 2000
+            },
+            "2013-11": {
+              "pool": 2711,
+              "sample": 2000
+            },
+            "2013-12": {
+              "pool": 3503,
+              "sample": 2000
+            },
+            "2014-01": {
+              "pool": 3561,
+              "sample": 2000
+            },
+            "2014-02": {
+              "pool": 3773,
+              "sample": 2000
+            },
+            "2014-03": {
+              "pool": 3375,
+              "sample": 2000
+            },
+            "2014-04": {
+              "pool": 3232,
+              "sample": 1000
+            },
+            "2014-05": {
+              "pool": 4509,
+              "sample": 1000
+            },
+            "2014-06": {
+              "pool": 3340,
+              "sample": 1000
+            }
+          },
+          "model_sha256": "a13488f0bd9a1c7e91fb2bb904ccb9e3468bb432709e576a7343b9cecc71d2b9"
+        },
+        "recent": {
+          "train_n": 18000,
+          "val_n": 3000,
+          "train_default": 173,
+          "train_prepay": 3743,
+          "train_start": "2016-07-01",
+          "train_end": "2017-03-01",
+          "val_start": "2017-04-01",
+          "val_end": "2017-06-01",
+          "epochs": 16,
+          "month_quotas": {
+            "2016-07": {
+              "pool": 3567,
+              "sample": 2000
+            },
+            "2016-08": {
+              "pool": 4039,
+              "sample": 2000
+            },
+            "2016-09": {
+              "pool": 3606,
+              "sample": 2000
+            },
+            "2016-10": {
+              "pool": 4048,
+              "sample": 2000
+            },
+            "2016-11": {
+              "pool": 3629,
+              "sample": 2000
+            },
+            "2016-12": {
+              "pool": 3819,
+              "sample": 2000
+            },
+            "2017-01": {
+              "pool": 3066,
+              "sample": 2000
+            },
+            "2017-02": {
+              "pool": 3643,
+              "sample": 2000
+            },
+            "2017-03": {
+              "pool": 3930,
+              "sample": 2000
+            },
+            "2017-04": {
+              "pool": 3296,
+              "sample": 1000
+            },
+            "2017-05": {
+              "pool": 4026,
+              "sample": 1000
+            },
+            "2017-06": {
+              "pool": 3211,
+              "sample": 1000
+            }
+          },
+          "model_sha256": "88faac3314d0bea721193380562d4878b49bea0c3ffafb7cab938fd89b2a562c"
+        }
+      }
+    },
+    "test": {
+      "archive": {
+        "archive_sha256": "2487090c7bfa88e3831183e2eb633109004d3a427e031cca64ea790c04a40ded",
+        "widths": [
+          31,
+          35
+        ],
+        "origination_n": 50000,
+        "target_entry_n": 34055,
+        "eligible_age0_n": 33249,
+        "included_n": 33249,
+        "end_of_file_month": "202606",
+        "excluded_reasons": {},
+        "events": {
+          "0": 25237,
+          "2": 7664,
+          "1": 348
+        }
+      },
+      "model_sha256": {
+        "old": "a13488f0bd9a1c7e91fb2bb904ccb9e3468bb432709e576a7343b9cecc71d2b9",
+        "recent": "88faac3314d0bea721193380562d4878b49bea0c3ffafb7cab938fd89b2a562c"
+      },
+      "metrics_sha256": "fc43cf3312e4e127b5616d9963261f92bdef9fcf51cf0c7d883df9a7feb6f303",
+      "comparison_sha256": "874e715aabf8bb52e65af1d39a41b3a27f55382f5edd352a275362982298f915",
+      "float64_normalized_monthly_probabilities": true,
+      "normalization_runner_sha256": "7de31fb6dd32c358b31530f2fc835831177cd57f423332107b0e7c3ed835510f"
+    }
+  }
+}

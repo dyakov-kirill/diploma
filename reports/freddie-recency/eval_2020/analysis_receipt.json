@@ -1,0 +1,28 @@
+{
+  "archive": {
+    "archive_sha256": "2487090c7bfa88e3831183e2eb633109004d3a427e031cca64ea790c04a40ded",
+    "widths": [
+      31,
+      35
+    ],
+    "origination_n": 50000,
+    "target_entry_n": 34055,
+    "eligible_age0_n": 33249,
+    "included_n": 33249,
+    "end_of_file_month": "202606",
+    "excluded_reasons": {},
+    "events": {
+      "0": 25237,
+      "2": 7664,
+      "1": 348
+    }
+  },
+  "model_sha256": {
+    "old": "a13488f0bd9a1c7e91fb2bb904ccb9e3468bb432709e576a7343b9cecc71d2b9",
+    "recent": "88faac3314d0bea721193380562d4878b49bea0c3ffafb7cab938fd89b2a562c"
+  },
+  "metrics_sha256": "fc43cf3312e4e127b5616d9963261f92bdef9fcf51cf0c7d883df9a7feb6f303",
+  "comparison_sha256": "874e715aabf8bb52e65af1d39a41b3a27f55382f5edd352a275362982298f915",
+  "float64_normalized_monthly_probabilities": true,
+  "normalization_runner_sha256": "7de31fb6dd32c358b31530f2fc835831177cd57f423332107b0e7c3ed835510f"
+}

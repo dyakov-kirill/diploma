@@ -1,0 +1,134 @@
+{
+  "year": 2018,
+  "report_cap": "2018-05",
+  "protocol_sha256": "cc70e266ccb8a45c350a7603229f0b38cebce7d5655c99df4f2dcda6ca359d4b",
+  "runner_sha256": "a0671f674498e39a3bad4d165970f95a7547ce87364dd83d7d21f08e28a82514",
+  "trainer_sha256": "2bfd46542d68c7f57a1cf4970fd528ccd419166dd676273e203dc2ad84ef205b",
+  "loader_sha256": "57c7efa1b0b80e5c471dbd6f2d97ffa2e7d88081b291ece56331f2c04f85023f",
+  "models": {
+    "old": {
+      "train_n": 18000,
+      "val_n": 3000,
+      "train_default": 156,
+      "train_prepay": 5699,
+      "train_start": "2011-07-01",
+      "train_end": "2012-03-01",
+      "val_start": "2012-04-01",
+      "val_end": "2012-06-01",
+      "epochs": 23,
+      "month_quotas": {
+        "2011-07": {
+          "pool": 3313,
+          "sample": 2000
+        },
+        "2011-08": {
+          "pool": 4112,
+          "sample": 2000
+        },
+        "2011-09": {
+          "pool": 3163,
+          "sample": 2000
+        },
+        "2011-10": {
+          "pool": 3455,
+          "sample": 2000
+        },
+        "2011-11": {
+          "pool": 4397,
+          "sample": 2000
+        },
+        "2011-12": {
+          "pool": 3938,
+          "sample": 2000
+        },
+        "2012-01": {
+          "pool": 3445,
+          "sample": 2000
+        },
+        "2012-02": {
+          "pool": 3685,
+          "sample": 2000
+        },
+        "2012-03": {
+          "pool": 3517,
+          "sample": 2000
+        },
+        "2012-04": {
+          "pool": 3901,
+          "sample": 1000
+        },
+        "2012-05": {
+          "pool": 3628,
+          "sample": 1000
+        },
+        "2012-06": {
+          "pool": 3637,
+          "sample": 1000
+        }
+      },
+      "model_sha256": "2e2db48582a3333113ec4447cf4af84c63b8599c9f251d27fa09690e90e72499"
+    },
+    "recent": {
+      "train_n": 18000,
+      "val_n": 3000,
+      "train_default": 153,
+      "train_prepay": 5679,
+      "train_start": "2014-07-01",
+      "train_end": "2015-03-01",
+      "val_start": "2015-04-01",
+      "val_end": "2015-06-01",
+      "epochs": 15,
+      "month_quotas": {
+        "2014-07": {
+          "pool": 3437,
+          "sample": 2000
+        },
+        "2014-08": {
+          "pool": 3992,
+          "sample": 2000
+        },
+        "2014-09": {
+          "pool": 3591,
+          "sample": 2000
+        },
+        "2014-10": {
+          "pool": 3598,
+          "sample": 2000
+        },
+        "2014-11": {
+          "pool": 3545,
+          "sample": 2000
+        },
+        "2014-12": {
+          "pool": 3572,
+          "sample": 2000
+        },
+        "2015-01": {
+          "pool": 3519,
+          "sample": 2000
+        },
+        "2015-02": {
+          "pool": 3541,
+          "sample": 2000
+        },
+        "2015-03": {
+          "pool": 2782,
+          "sample": 2000
+        },
+        "2015-04": {
+          "pool": 3595,
+          "sample": 1000
+        },
+        "2015-05": {
+          "pool": 4642,
+          "sample": 1000
+        },
+        "2015-06": {
+          "pool": 3865,
+          "sample": 1000
+        }
+      },
+      "model_sha256": "e2139e9b777b68ef4ebb9ae81dfb375ffd9c698779b4679438d4c853073154d0"
+    }
+  }
+}

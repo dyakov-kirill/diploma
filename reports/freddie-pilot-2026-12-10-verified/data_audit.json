@@ -1,0 +1,172 @@
+[
+  {
+    "vintage": 2010,
+    "origination_rows": 50000,
+    "performance_rows": 3455416,
+    "sampled": 10000,
+    "matched": 10000,
+    "age_zero_eligible": 8972,
+    "complete_entry": 8972,
+    "included": 8970,
+    "events": {
+      "0": 5253,
+      "2": 3608,
+      "1": 109
+    },
+    "censor_reasons": {
+      "administrative": 5236,
+      "other_closure": 17
+    },
+    "excluded": {
+      "conflicting_events": 2
+    },
+    "median_duration": 36.0,
+    "high_ltv_included": 84,
+    "missing": {
+      "fico": 0,
+      "ltv": 0,
+      "rate": 0
+    }
+  },
+  {
+    "vintage": 2011,
+    "origination_rows": 50000,
+    "performance_rows": 3645574,
+    "sampled": 10000,
+    "matched": 10000,
+    "age_zero_eligible": 8863,
+    "complete_entry": 8863,
+    "included": 8861,
+    "events": {
+      "0": 5601,
+      "2": 3172,
+      "1": 88
+    },
+    "censor_reasons": {
+      "administrative": 5584,
+      "other_closure": 17
+    },
+    "excluded": {
+      "conflicting_events": 2
+    },
+    "median_duration": 36.0,
+    "high_ltv_included": 254,
+    "missing": {
+      "fico": 0,
+      "ltv": 1,
+      "rate": 0
+    }
+  },
+  {
+    "vintage": 2012,
+    "origination_rows": 50000,
+    "performance_rows": 4538907,
+    "sampled": 10000,
+    "matched": 10000,
+    "age_zero_eligible": 8635,
+    "complete_entry": 8635,
+    "included": 8635,
+    "events": {
+      "0": 7072,
+      "2": 1493,
+      "1": 70
+    },
+    "censor_reasons": {
+      "administrative": 7051,
+      "other_closure": 21
+    },
+    "excluded": {},
+    "median_duration": 36.0,
+    "high_ltv_included": 923,
+    "missing": {
+      "fico": 0,
+      "ltv": 2,
+      "rate": 0
+    }
+  },
+  {
+    "vintage": 2013,
+    "origination_rows": 50000,
+    "performance_rows": 4228916,
+    "sampled": 10000,
+    "matched": 10000,
+    "age_zero_eligible": 8627,
+    "complete_entry": 8627,
+    "included": 8627,
+    "events": {
+      "0": 6725,
+      "2": 1830,
+      "1": 72
+    },
+    "censor_reasons": {
+      "administrative": 6715,
+      "other_closure": 10
+    },
+    "excluded": {},
+    "median_duration": 36.0,
+    "high_ltv_included": 567,
+    "missing": {
+      "fico": 1,
+      "ltv": 0,
+      "rate": 0
+    }
+  },
+  {
+    "vintage": 2014,
+    "origination_rows": 50000,
+    "performance_rows": 3420282,
+    "sampled": 10000,
+    "matched": 10000,
+    "age_zero_eligible": 8649,
+    "complete_entry": 8649,
+    "included": 8647,
+    "events": {
+      "0": 5759,
+      "2": 2814,
+      "1": 74
+    },
+    "censor_reasons": {
+      "administrative": 5746,
+      "other_closure": 13
+    },
+    "excluded": {
+      "conflicting_events": 2
+    },
+    "median_duration": 36.0,
+    "high_ltv_included": 164,
+    "missing": {
+      "fico": 1,
+      "ltv": 1,
+      "rate": 0
+    }
+  },
+  {
+    "vintage": 2015,
+    "origination_rows": 50000,
+    "performance_rows": 3501425,
+    "sampled": 10000,
+    "matched": 10000,
+    "age_zero_eligible": 8765,
+    "complete_entry": 8765,
+    "included": 8757,
+    "events": {
+      "0": 6476,
+      "2": 2197,
+      "1": 84
+    },
+    "censor_reasons": {
+      "administrative": 6475,
+      "other_closure": 1
+    },
+    "excluded": {
+      "conflicting_events": 8
+    },
+    "median_duration": 36.0,
+    "high_ltv_included": 64,
+    "missing": {
+      "fico": 0,
+      "ltv": 1,
+      "rate": 0
+    }
+  }
+]

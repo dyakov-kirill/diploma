@@ -1,0 +1,20 @@
+{
+  "archive_sha256": "6af6b0fd41756e6c101ff39c0ae33db087a3a2fc6b3b72df4c934db6d534aec1",
+  "widths": [
+    31,
+    35
+  ],
+  "origination_n": 50000,
+  "target_entry_n": 49966,
+  "eligible_age0_n": 44158,
+  "included_n": 44141,
+  "end_of_file_month": "202606",
+  "excluded_reasons": {
+    "conflicting_events": 17
+  },
+  "events": {
+    "0": 34628,
+    "2": 9081,
+    "1": 432
+  }
+}

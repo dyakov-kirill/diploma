@@ -1,0 +1,139 @@
+{
+  "train": {
+    "n": 106359,
+    "default": 211,
+    "prepay": 2180,
+    "start": "2022-01-01",
+    "end": "2024-03-01"
+  },
+  "val": {
+    "n": 13109,
+    "default": 18,
+    "prepay": 446,
+    "start": "2024-04-01",
+    "end": "2024-06-01"
+  },
+  "audits": {
+    "2021": {
+      "archive_sha256": "cc31fd0fcc8206797c549353ddb4b57486cdf0fd4ef87fb2b2c9a48082faf787",
+      "widths": [
+        31,
+        35
+      ],
+      "origination_n": 50000,
+      "target_entry_n": 7953,
+      "eligible_age0_n": 7709,
+      "included_n": 7708,
+      "end_of_file_month": "202606",
+      "excluded_reasons": {
+        "no_complete_observation": 1
+      },
+      "events": {
+        "0": 7587,
+        "2": 109,
+        "1": 12
+      }
+    },
+    "2022": {
+      "archive_sha256": "53055dcb1f49bde3263ec371d5051b4ad1ca7fb8c102a4a12279178da4c10bb1",
+      "widths": [
+        31,
+        35
+      ],
+      "origination_n": 50000,
+      "target_entry_n": 50000,
+      "eligible_age0_n": 48085,
+      "included_n": 48083,
+      "end_of_file_month": "202606",
+      "excluded_reasons": {
+        "no_complete_observation": 2
+      },
+      "events": {
+        "0": 47133,
+        "2": 851,
+        "1": 99
+      }
+    },
+    "2023": {
+      "archive_sha256": "b3645dfa849d1928828019721f643e21b54cb4429f0a5ea246c19cfcc6b5bb80",
+      "widths": [
+        31,
+        35
+      ],
+      "origination_n": 50000,
+      "target_entry_n": 49968,
+      "eligible_age0_n": 47429,
+      "included_n": 47428,
+      "end_of_file_month": "202606",
+      "excluded_reasons": {
+        "no_complete_observation": 1
+      },
+      "events": {
+        "0": 46183,
+        "2": 1149,
+        "1": 96
+      }
+    },
+    "2024": {
+      "archive_sha256": "757aa308feb66d4dd00061241cde08734f4a17d7daf3a96858e1ab8098d1bae4",
+      "widths": [
+        31,
+        35
+      ],
+      "origination_n": 50000,
+      "target_entry_n": 16779,
+      "eligible_age0_n": 16250,
+      "included_n": 16249,
+      "end_of_file_month": "202606",
+      "excluded_reasons": {
+        "no_complete_observation": 1
+      },
+      "events": {
+        "0": 15710,
+        "2": 517,
+        "1": 22
+      }
+    }
+  },
+  "fingerprints": {
+    "PROTOCOL.md": "0d89e7bd668626268835a18caff7c1f0eddf31a5219a48395843b6a055fae083",
+    "experiment.py": "0a9ab90d8304a8db5f83a43c5f6c468d9975aa2336e0f43b1af279a6992d7612",
+    "spread.py": "5f709720cde8cbf923bd6f8709f21640fb23fbcda4291be1563dfd42b122d1b6",
+    "pmms.csv": "dfb8e679662ebe062b85d7dd579ffd0cb31a8817d2d28fb689810429b82ed323",
+    "calendar_loader.py": "9db7ca28909ee07cd26b5c02fb9daf84395922bc494dc7e1a7a7ce4eae41b73f",
+    "rank_calibration.py": "3bf1c67505e71624e99d8897e74c2e8273de127f513b010cbbe599ad3bf93378"
+  },
+  "fit": {
+    "base-42.pkl": {
+      "epochs": 28,
+      "validation_loss": 0.21045410286617258,
+      "sha256": "472eee1f272ee641eb7ad29f5fcb47dc6ac39aeac66746b32b38b7730784c5ec"
+    },
+    "spread-42.pkl": {
+      "epochs": 19,
+      "validation_loss": 0.2113277357606177,
+      "sha256": "65defd7b473a177d7a06f65cd7a005be7c3d22259b9c113a0b97fd3d98ae8a5c"
+    },
+    "base-91.pkl": {
+      "epochs": 30,
+      "validation_loss": 0.20976098439124002,
+      "sha256": "b5ed61c838bb5fb2353e0fc8cb6384bc5df8bf56d6c3410a40b3fe32336270d5"
+    },
+    "spread-91.pkl": {
+      "epochs": 30,
+      "validation_loss": 0.20909932400107392,
+      "sha256": "2642e87b074eccf66205ee1e01475473dc2126b6bbe2daf6776b68aad1c76aed"
+    },
+    "base-172.pkl": {
+      "epochs": 22,
+      "validation_loss": 0.21020971547457853,
+      "sha256": "7ca87125486ac767b21e0b53e866f80464adbd12a572483dc8c99692a33ef236"
+    },
+    "spread-172.pkl": {
+      "epochs": 22,
+      "validation_loss": 0.2104259854423726,
+      "sha256": "f91ae90523eee1dbe2c965397dae2c121c45586b181678d5380c0374209e122d"
+    }
+  },
+  "test_2025_loaded_in_this_run": false
+}

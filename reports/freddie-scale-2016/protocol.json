@@ -1,0 +1,32 @@
+{
+  "freeze_date": "2016-07-01",
+  "last_report": "2016-05",
+  "base_vintages": [
+    2010,
+    2011,
+    2012,
+    2013,
+    2014
+  ],
+  "adapt_vintage": 2015,
+  "cal_start": "2015-01-01",
+  "cal_end_exclusive": "2015-07-01",
+  "target_vintage": 2016,
+  "test_start": "2016-07-01",
+  "test_end_exclusive": "2017-07-01",
+  "min_file_reporting_date": "2020-05-01",
+  "horizons": [
+    12,
+    24,
+    36
+  ],
+  "windows": [
+    3,
+    6,
+    12
+  ],
+  "train_max": 26000,
+  "train_seed": 2058,
+  "bootstrap_seed": 841,
+  "bootstrap_reps": 500
+}

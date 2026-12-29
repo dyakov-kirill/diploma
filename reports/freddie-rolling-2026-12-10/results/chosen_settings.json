@@ -1,0 +1,18 @@
+{
+  "baseline_fixed": [
+    5e-05,
+    0.0
+  ],
+  "baseline_adaptive": [
+    5e-05,
+    2.0
+  ],
+  "mlp_fixed": [
+    0.0005,
+    0.0
+  ],
+  "mlp_adaptive": [
+    0.0005,
+    2.0
+  ]
+}

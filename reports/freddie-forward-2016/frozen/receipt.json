@@ -1,0 +1,27 @@
+{
+  "freeze_date": "2016-07-01",
+  "latest_input_report": "2016-05",
+  "training_n": 26000,
+  "validation_n": 22684,
+  "adaptation_n": 7026,
+  "test_rows_read": 0,
+  "protocol_sha256": "da2f8f104ffe38886dff0c1e0a435d0c7aa709ab4e1435b09b8fa68acfd56354",
+  "protocol_text_sha256": "ac7a3df3eb62fbc431004efb184472c7c20675f7c65370e55b58a3edeb5f26f0",
+  "runner_sha256": "1b1cec9ca42f1154859e54bc865cf9860cd985471cd0c7201c5f16dea65df214",
+  "historical_configs_sha256": "3c34faa288ac0345141ba16469000015be690f033054eb21124a803f0a9c54ac",
+  "prior_data_receipt_sha256": {
+    "2010": "4115b94f846ed82d84ae549bc487be454abf7c20124e733edcd67a230a32f417",
+    "2011": "8247b61bb9bfe97bab7a63ba46e3739c50dc3b9e610c2921f3ab9976574a062c",
+    "2012": "d22d64c1fc4de9c1cfbae752feb11b78231ca517fd398d4bae041d08564afee7",
+    "2013": "fcdbb12db1266a6f98869d61609b298a766cb60f76944a6ce3c3a8e14853bec1",
+    "2014": "5a9e0787a22128583de91878b9c07ab6cec873f9233912bc507c65ddda1bb4e5",
+    "2015": "0b26c13eedec263d8ddef7ee64b4aad4abb529380a13455fd9718fd6ebf60a2f"
+  },
+  "frozen_hashes": {
+    "baseline.pkl": "52a22a19040cd2cf25c511f9e95105f23c83747bbf3279735640eef815df18b6",
+    "mlp.pkl": "d58e19f476c23b179d5f1b846c994350db8c6c8f8727ea7dc66868d315192aeb",
+    "adapters.json": "efbb2af86bec4d5d6b20d47608596247075b78794e9279f776f3a6e5e9351373",
+    "demo.csv": "e61a316bf01ca1ec3b35a1ebc94bed4d7546834b1e9887fdb0e9497005703da9",
+    "demo.png": "43c2be60cf1ecf4c07c240e6ba35929c59b7d4221048967ab02faf3d101c8bd9"
+  }
+}

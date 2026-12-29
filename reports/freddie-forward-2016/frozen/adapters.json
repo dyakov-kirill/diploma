@@ -1,0 +1,174 @@
+{
+  "baseline": {
+    "fixed_3": {
+      "delta": [
+        -3.329620245554505,
+        -2.3139656843685286
+      ],
+      "counts": [
+        0,
+        35
+      ],
+      "status": "rare_events",
+      "penalty": 5e-05,
+      "strength": 0.0,
+      "n": 7026
+    },
+    "adaptive_3": {
+      "delta": [
+        -2.51652488371186,
+        -2.305518222432788
+      ],
+      "counts": [
+        0,
+        35
+      ],
+      "status": "rare_events",
+      "penalty": 5e-05,
+      "strength": 2.0,
+      "n": 7026
+    },
+    "fixed_6": {
+      "delta": [
+        -2.9865384388519227,
+        -1.952049845971228
+      ],
+      "counts": [
+        0,
+        90
+      ],
+      "status": "rare_events",
+      "penalty": 5e-05,
+      "strength": 0.0,
+      "n": 7026
+    },
+    "adaptive_6": {
+      "delta": [
+        -2.1954880478554593,
+        -1.9475380879670685
+      ],
+      "counts": [
+        0,
+        90
+      ],
+      "status": "rare_events",
+      "penalty": 5e-05,
+      "strength": 2.0,
+      "n": 7026
+    },
+    "fixed_12": {
+      "delta": [
+        -2.363219972912515,
+        -1.283431503581729
+      ],
+      "counts": [
+        7,
+        298
+      ],
+      "status": "ok",
+      "penalty": 5e-05,
+      "strength": 0.0,
+      "n": 7026
+    },
+    "adaptive_12": {
+      "delta": [
+        -2.238213537188561,
+        -1.2830888179291113
+      ],
+      "counts": [
+        7,
+        298
+      ],
+      "status": "ok",
+      "penalty": 5e-05,
+      "strength": 2.0,
+      "n": 7026
+    }
+  },
+  "mlp": {
+    "fixed_3": {
+      "delta": [
+        -0.04561419773064522,
+        -0.03641369219967835
+      ],
+      "counts": [
+        0,
+        35
+      ],
+      "status": "rare_events",
+      "penalty": 0.0005,
+      "strength": 0.0,
+      "n": 7026
+    },
+    "adaptive_3": {
+      "delta": [
+        -0.017536678353189346,
+        -0.03331226103303748
+      ],
+      "counts": [
+        0,
+        35
+      ],
+      "status": "rare_events",
+      "penalty": 0.0005,
+      "strength": 2.0,
+      "n": 7026
+    },
+    "fixed_6": {
+      "delta": [
+        -0.07945290525274303,
+        -0.24481171112804162
+      ],
+      "counts": [
+        0,
+        90
+      ],
+      "status": "rare_events",
+      "penalty": 0.0005,
+      "strength": 0.0,
+      "n": 7026
+    },
+    "adaptive_6": {
+      "delta": [
+        -0.028228538460217046,
+        -0.2407569597719447
+      ],
+      "counts": [
+        0,
+        90
+      ],
+      "status": "rare_events",
+      "penalty": 0.0005,
+      "strength": 2.0,
+      "n": 7026
+    },
+    "fixed_12": {
+      "delta": [
+        -0.05360254719330259,
+        -0.303773087193166
+      ],
+      "counts": [
+        7,
+        298
+      ],
+      "status": "ok",
+      "penalty": 0.0005,
+      "strength": 0.0,
+      "n": 7026
+    },
+    "adaptive_12": {
+      "delta": [
+        -0.03995691985130244,
+        -0.3047931934599189
+      ],
+      "counts": [
+        7,
+        298
+      ],
+      "status": "ok",
+      "penalty": 0.0005,
+      "strength": 2.0,
+      "n": 7026
+    }
+  }
+}

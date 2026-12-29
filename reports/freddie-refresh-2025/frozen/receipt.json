@@ -1,0 +1,44 @@
+{
+  "test_vintage": 2025,
+  "latest_input_report": "2024-11",
+  "train": {
+    "n": 58968,
+    "default": 391,
+    "prepay": 2288,
+    "start": "2022-01-01",
+    "end": "2023-03-01"
+  },
+  "validation": {
+    "n": 11882,
+    "default": 75,
+    "prepay": 517,
+    "start": "2023-04-01",
+    "end": "2023-06-01"
+  },
+  "historical": {
+    "n": 25053,
+    "default": 145,
+    "prepay": 1698,
+    "start": "2023-07-01",
+    "end": "2023-12-01"
+  },
+  "benchmark_probs": [
+    0.9263050447769127,
+    0.005798453058882733,
+    0.06789650216420458
+  ],
+  "older_adjustment": 1.2,
+  "new_epochs": 23,
+  "new_sha256": "e910a629a3d753dd3870a6f56b172e32d76e2a105d633545ebc1dcd8e5034541",
+  "old_sha256": "88faac3314d0bea721193380562d4878b49bea0c3ffafb7cab938fd89b2a562c",
+  "protocol_sha256": "6e6e9cef592dcb899c5812d884a08fb22e7c22a0a7b1b2d7b385299276439b20",
+  "runner_sha256": "74c322edc9685d8c50f317614a41b9689374909b1970aa5df2b01e8da19256cd",
+  "loader_sha256": "9db7ca28909ee07cd26b5c02fb9daf84395922bc494dc7e1a7a7ce4eae41b73f",
+  "legacy_adjuster_sha256": "c8b8e1d4454749847e605bb265f810fc14b3ab42785e6c2fc981f4bd0627929b",
+  "datasets": {
+    "2021": "35c89f21f9aed4b483f117e5c1a6f466976a25759f3b9bf7fbf7fe444d976fd8",
+    "2022": "8aa4017750e59255cb807d19f35b17c26be693ddb706e334850fbc3e0464da95",
+    "2023": "ac614388b6ecfe8688bf39b2a1c41ccfe300e0871dcecc2d5a70604c1ab8b878"
+  },
+  "test_archive_read_before_freeze": false
+}

@@ -1,0 +1,274 @@
+{
+  "2023": {
+    "frozen": {
+      "test_vintage": 2023,
+      "report_cap": "2023-05",
+      "calibration_vintage": 2021,
+      "cal_n": 24482,
+      "guard_n": 7704,
+      "guard_start": "2022-01-01",
+      "candidate_offset": 1.2,
+      "applied_offset": 1.2,
+      "cal_observed": 0.00408772976244031,
+      "historical_guard_raw": {
+        "1": {
+          "observed": 0.004547964297849019,
+          "predicted": 0.0013534115278795366,
+          "brier": 0.004527147642581962,
+          "auc": 0.7405327577289619,
+          "events": 35
+        },
+        "2": {
+          "observed": 0.033520745078789146,
+          "predicted": 0.03917061798895555,
+          "brier": 0.032326901265533364,
+          "auc": 0.5921274780919549,
+          "events": 258
+        }
+      },
+      "historical_guard_candidate": {
+        "1": {
+          "observed": 0.004547964297849019,
+          "predicted": 0.004461412191984072,
+          "brier": 0.004509531561020571,
+          "auc": 0.740529019836779,
+          "events": 35
+        },
+        "2": {
+          "observed": 0.033520745078789146,
+          "predicted": 0.03917061798895555,
+          "brier": 0.032326901265533364,
+          "auc": 0.5921274780919549,
+          "events": 258
+        }
+      },
+      "model_sha256": "88faac3314d0bea721193380562d4878b49bea0c3ffafb7cab938fd89b2a562c",
+      "protocol_sha256": "ce5f80c772c69a2679dbbbd4d21b7cb035a6d5df4f54dd3921e9d8172009e4a7",
+      "runner_sha256": "c8b8e1d4454749847e605bb265f810fc14b3ab42785e6c2fc981f4bd0627929b",
+      "loader_sha256": "9db7ca28909ee07cd26b5c02fb9daf84395922bc494dc7e1a7a7ce4eae41b73f",
+      "calibration_history": {
+        "archive_sha256": "cc31fd0fcc8206797c549353ddb4b57486cdf0fd4ef87fb2b2c9a48082faf787",
+        "widths": [
+          31,
+          35
+        ],
+        "origination_n": 50000,
+        "target_entry_n": 33443,
+        "eligible_age0_n": 32187,
+        "included_n": 32186,
+        "end_of_file_month": "202606",
+        "excluded_reasons": {
+          "no_complete_observation": 1
+        },
+        "events": {
+          "0": 30579,
+          "2": 1472,
+          "1": 135
+        }
+      },
+      "test_data_read_before_freeze": 0
+    },
+    "evaluation": {
+      "year": 2023,
+      "n": 32352,
+      "raw": {
+        "1": {
+          "observed": 0.006102281230727431,
+          "predicted": 0.00015756812627277942,
+          "brier": 0.006099968066707653,
+          "auc": 0.5327032844217394,
+          "events": 197
+        },
+        "2": {
+          "observed": 0.08511485990310567,
+          "predicted": 0.033217535055371006,
+          "brier": 0.08243631211376247,
+          "auc": 0.2950047984386703,
+          "events": 2748
+        }
+      },
+      "corrected": {
+        "1": {
+          "observed": 0.006102281230727431,
+          "predicted": 0.0005221043640363835,
+          "brier": 0.006095581727109956,
+          "auc": 0.5327032844217394,
+          "events": 197
+        },
+        "2": {
+          "observed": 0.08511485990310567,
+          "predicted": 0.033217535055371006,
+          "brier": 0.08243631211376247,
+          "auc": 0.2950047984386703,
+          "events": 2748
+        }
+      },
+      "effect": {
+        "delta_gap": -0.0003645362377636043,
+        "gap_lo": -0.00037152316490700224,
+        "gap_hi": -0.0003553251115406807,
+        "delta_brier": -4.3863395976976775e-06,
+        "brier_lo": -6.516051275227563e-06,
+        "brier_hi": -2.7237581153912296e-06
+      },
+      "passed": true,
+      "applied_offset": 1.2,
+      "audit": {
+        "archive_sha256": "b3645dfa849d1928828019721f643e21b54cb4429f0a5ea246c19cfcc6b5bb80",
+        "widths": [
+          31,
+          35
+        ],
+        "origination_n": 50000,
+        "target_entry_n": 33988,
+        "eligible_age0_n": 32352,
+        "included_n": 32352,
+        "end_of_file_month": "202606",
+        "excluded_reasons": {},
+        "events": {
+          "0": 29407,
+          "2": 2748,
+          "1": 197
+        }
+      },
+      "receipt_sha256": "a25c59d0f38ec971a979870fe17cc5f151f96bb23be2c7cb9216d8ffab12662b"
+    }
+  },
+  "2024": {
+    "frozen": {
+      "test_vintage": 2024,
+      "report_cap": "2024-05",
+      "calibration_vintage": 2022,
+      "cal_n": 24142,
+      "guard_n": 7552,
+      "guard_start": "2023-01-01",
+      "candidate_offset": 1.2,
+      "applied_offset": 1.2,
+      "cal_observed": 0.007433673167483812,
+      "historical_guard_raw": {
+        "1": {
+          "observed": 0.007696801425467238,
+          "predicted": 0.0003019314189959157,
+          "brier": 0.007691992557704452,
+          "auc": 0.544322010376128,
+          "events": 58
+        },
+        "2": {
+          "observed": 0.05796029394526718,
+          "predicted": 0.04166793973306006,
+          "brier": 0.05617116283541335,
+          "auc": 0.3546157418337621,
+          "events": 437
+        }
+      },
+      "historical_guard_candidate": {
+        "1": {
+          "observed": 0.007696801425467238,
+          "predicted": 0.000999228447110285,
+          "brier": 0.007683826456172727,
+          "auc": 0.5443243154593319,
+          "events": 58
+        },
+        "2": {
+          "observed": 0.05796029394526718,
+          "predicted": 0.04166793973306006,
+          "brier": 0.05617116283541335,
+          "auc": 0.3546157418337621,
+          "events": 437
+        }
+      },
+      "model_sha256": "88faac3314d0bea721193380562d4878b49bea0c3ffafb7cab938fd89b2a562c",
+      "protocol_sha256": "ce5f80c772c69a2679dbbbd4d21b7cb035a6d5df4f54dd3921e9d8172009e4a7",
+      "runner_sha256": "c8b8e1d4454749847e605bb265f810fc14b3ab42785e6c2fc981f4bd0627929b",
+      "loader_sha256": "9db7ca28909ee07cd26b5c02fb9daf84395922bc494dc7e1a7a7ce4eae41b73f",
+      "calibration_history": {
+        "archive_sha256": "53055dcb1f49bde3263ec371d5051b4ad1ca7fb8c102a4a12279178da4c10bb1",
+        "widths": [
+          31,
+          35
+        ],
+        "origination_n": 50000,
+        "target_entry_n": 32995,
+        "eligible_age0_n": 31696,
+        "included_n": 31694,
+        "end_of_file_month": "202606",
+        "excluded_reasons": {
+          "no_complete_observation": 2
+        },
+        "events": {
+          "0": 30109,
+          "2": 1348,
+          "1": 237
+        }
+      },
+      "test_data_read_before_freeze": 0
+    },
+    "evaluation": {
+      "year": 2024,
+      "n": 31740,
+      "raw": {
+        "1": {
+          "observed": 0.005398077594587764,
+          "predicted": 0.00022056989652387897,
+          "brier": 0.005395179182360598,
+          "auc": 0.5538187132464846,
+          "events": 171
+        },
+        "2": {
+          "observed": 0.08102157286398928,
+          "predicted": 0.03942316612688041,
+          "brier": 0.07781548467488406,
+          "auc": 0.33055121354932043,
+          "events": 2567
+        }
+      },
+      "corrected": {
+        "1": {
+          "observed": 0.005398077594587764,
+          "predicted": 0.0007308221857031989,
+          "brier": 0.005389844386508923,
+          "auc": 0.5538190854236147,
+          "events": 171
+        },
+        "2": {
+          "observed": 0.08102157286398928,
+          "predicted": 0.03942316612688041,
+          "brier": 0.07781548467488406,
+          "auc": 0.33055121354932043,
+          "events": 2567
+        }
+      },
+      "effect": {
+        "delta_gap": -0.000510252289179323,
+        "gap_lo": -0.0005193944440659732,
+        "gap_hi": -0.0005020405081628924,
+        "delta_brier": -5.334795851675075e-06,
+        "brier_lo": -7.547101637635731e-06,
+        "brier_hi": -3.5691539944376355e-06
+      },
+      "passed": true,
+      "applied_offset": 1.2,
+      "audit": {
+        "archive_sha256": "757aa308feb66d4dd00061241cde08734f4a17d7daf3a96858e1ab8098d1bae4",
+        "widths": [
+          31,
+          35
+        ],
+        "origination_n": 50000,
+        "target_entry_n": 33197,
+        "eligible_age0_n": 31741,
+        "included_n": 31740,
+        "end_of_file_month": "202606",
+        "excluded_reasons": {
+          "no_complete_observation": 1
+        },
+        "events": {
+          "0": 29002,
+          "2": 2567,
+          "1": 171
+        }
+      },
+      "receipt_sha256": "37453fbfc310e42c810771680da0369334f9b716aa155f67cc43bd4242fb7038"
+    }
+  }
+}

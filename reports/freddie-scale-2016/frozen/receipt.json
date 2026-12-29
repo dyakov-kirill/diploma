@@ -1,0 +1,75 @@
+{
+  "last_report": "2016-05",
+  "val_starts": "2014-02-01",
+  "bases": {
+    "small": {
+      "n": 26000,
+      "default": 245,
+      "prepay": 7141,
+      "epochs": 17,
+      "best_val": 1.0316990373248547,
+      "seconds": 19
+    },
+    "full": {
+      "n": 171739,
+      "default": 1622,
+      "prepay": 47504,
+      "epochs": 9,
+      "best_val": 1.0326056725090509,
+      "seconds": 44
+    }
+  },
+  "validation": {
+    "n": 22684,
+    "default": 98,
+    "prepay": 4000
+  },
+  "adjustment": {
+    "small": {
+      "3": {
+        "n": 7026,
+        "default": 0,
+        "prepay": 35
+      },
+      "6": {
+        "n": 7026,
+        "default": 0,
+        "prepay": 90
+      },
+      "12": {
+        "n": 7026,
+        "default": 7,
+        "prepay": 298
+      }
+    },
+    "full": {
+      "3": {
+        "n": 14763,
+        "default": 0,
+        "prepay": 74
+      },
+      "6": {
+        "n": 14763,
+        "default": 2,
+        "prepay": 211
+      },
+      "12": {
+        "n": 14763,
+        "default": 15,
+        "prepay": 669
+      }
+    }
+  },
+  "untouched_test_years_at_freeze": [
+    2017,
+    2018
+  ],
+  "protocol_sha256": "eac5a0c9241ad560daf042df2391b09df69655fdda2f8c568afe01db231c4146",
+  "runner_sha256": "2bfd46542d68c7f57a1cf4970fd528ccd419166dd676273e203dc2ad84ef205b",
+  "loader_sha256": "57c7efa1b0b80e5c471dbd6f2d97ffa2e7d88081b291ece56331f2c04f85023f",
+  "artifact_hashes": {
+    "small.pkl": "d5cc884e49d64bdff54b29afbac923577f7b7a51687d35a38fa4c1ac7809d056",
+    "full.pkl": "a5fea475c227ca501ee342a5372daa6e6548935faa6d58ef2cf4542afd35731f",
+    "adapters.json": "28b8f330609c011620f2e681ce91b307c92e4752c573ff1c2c181382c5377ee1"
+  }
+}

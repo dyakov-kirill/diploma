@@ -1,0 +1,74 @@
+{
+  "small_small_fixed": {
+    "delta": [
+      -0.05360254719330259,
+      -0.303773087193166
+    ],
+    "status": "ok",
+    "lambda_base": 0.0005,
+    "strength": 0.0
+  },
+  "small_small_adaptive": {
+    "delta": [
+      -0.03995691985130244,
+      -0.3047931934599189
+    ],
+    "status": "ok",
+    "lambda_base": 0.0005,
+    "strength": 2.0
+  },
+  "small_full_fixed": {
+    "delta": [
+      -0.05238976163920721,
+      -0.25169064004551583
+    ],
+    "status": "ok",
+    "lambda_base": 0.0005,
+    "strength": 0.0
+  },
+  "small_full_adaptive": {
+    "delta": [
+      -0.04392080355423496,
+      -0.25322364839275757
+    ],
+    "status": "ok",
+    "lambda_base": 0.0005,
+    "strength": 2.0
+  },
+  "full_small_fixed": {
+    "delta": [
+      -0.015131134763886011,
+      -0.21627710248035661
+    ],
+    "status": "ok",
+    "lambda_base": 0.0005,
+    "strength": 0.0
+  },
+  "full_small_adaptive": {
+    "delta": [
+      -0.013961134240539934,
+      -0.21583455785413158
+    ],
+    "status": "ok",
+    "lambda_base": 0.0005,
+    "strength": 2.0
+  },
+  "full_full_fixed": {
+    "delta": [
+      -0.014065859665174948,
+      -0.16375682639027003
+    ],
+    "status": "ok",
+    "lambda_base": 0.0005,
+    "strength": 0.0
+  },
+  "full_full_adaptive": {
+    "delta": [
+      -0.013487566000573346,
+      -0.16355837037314117
+    ],
+    "status": "ok",
+    "lambda_base": 0.0005,
+    "strength": 2.0
+  }
+}

@@ -1,0 +1,342 @@
+{
+  "2021": {
+    "frozen": {
+      "test_vintage": 2021,
+      "report_cap": "2021-05",
+      "model_sha256": "88faac3314d0bea721193380562d4878b49bea0c3ffafb7cab938fd89b2a562c",
+      "protocol_sha256": "4087f5bda433538ecea15c8208ce141ff95df530d673359cf75f4c92222a508e",
+      "runner_sha256": "630cff97b848410c97f5b0b9862d36c682404ac34cb873e479b4d5c2e442a387",
+      "loader_sha256": "57c7efa1b0b80e5c471dbd6f2d97ffa2e7d88081b291ece56331f2c04f85023f",
+      "anchors": {
+        "12": "e8faf654aff9fab15a1245328aa9b742c37a094acc758ead7a8e206cd09fea62",
+        "24": "1903634186cb22f3016c322a98a4b840e4fe50c832257137ca2ec35955467cf3",
+        "36": "d29df555805eb91a2b68cb3f60ff39b341b22fd3310c2a1992708c4a23127ea6"
+      },
+      "variants": {
+        "rolling": {
+          "offsets": [
+            1.889331780504085,
+            0.9721248635999444
+          ],
+          "anchors": [
+            {
+              "horizon": 12,
+              "n": 30647,
+              "observed": [
+                0.032636533411095875,
+                0.20548886722650073
+              ],
+              "raw": [
+                0.0023207013903367305,
+                0.05437134557644673
+              ],
+              "calibrated": [
+                0.014401206704411942,
+                0.1354502387157413
+              ],
+              "def_events": 999,
+              "prepay_events": 6290
+            },
+            {
+              "horizon": 24,
+              "n": 29486,
+              "observed": [
+                0.035264671976192756,
+                0.4613244572936812
+              ],
+              "raw": [
+                0.0061662870696518116,
+                0.18828448842947537
+              ],
+              "calibrated": [
+                0.03310403798319836,
+                0.4127374479423688
+              ],
+              "def_events": 1038,
+              "prepay_events": 13581
+            },
+            {
+              "horizon": 36,
+              "n": 30793,
+              "observed": [
+                0.04272984075491991,
+                0.36699551006498915
+              ],
+              "raw": [
+                0.01282800205985292,
+                0.2569203066522331
+              ],
+              "calibrated": [
+                0.06273473012219734,
+                0.5178977599158748
+              ],
+              "def_events": 1314,
+              "prepay_events": 11286
+            }
+          ],
+          "objective_before": 3.3111309691623396,
+          "objective_after": 0.7419359128275276
+        },
+        "mature": {
+          "offsets": [
+            0.3045062425245231,
+            -0.03569296881956555
+          ],
+          "anchors": [
+            {
+              "horizon": 12,
+              "n": 30793,
+              "observed": [
+                0.0035743963355667208,
+                0.04783868433281621
+              ],
+              "raw": [
+                0.0027386548807809036,
+                0.05792475748034422
+              ],
+              "calibrated": [
+                0.00371491688139593,
+                0.05592848926444755
+              ],
+              "def_events": 110,
+              "prepay_events": 1472
+            },
+            {
+              "horizon": 24,
+              "n": 30793,
+              "observed": [
+                0.007996855303234187,
+                0.13993142925828153
+              ],
+              "raw": [
+                0.007315986011125377,
+                0.14905387324391497
+              ],
+              "calibrated": [
+                0.009928770099878569,
+                0.14404065892910883
+              ],
+              "def_events": 246,
+              "prepay_events": 4304
+            },
+            {
+              "horizon": 36,
+              "n": 30793,
+              "observed": [
+                0.04272984075491991,
+                0.36699551006498915
+              ],
+              "raw": [
+                0.01282800205985292,
+                0.2569203066522331
+              ],
+              "calibrated": [
+                0.01741958440384039,
+                0.24854085032149412
+              ],
+              "def_events": 1314,
+              "prepay_events": 11286
+            }
+          ],
+          "objective_before": 0.1794578800584615,
+          "objective_after": 0.12200511763637772
+        }
+      },
+      "holdout_rows_read_before_freeze": 0
+    },
+    "evaluation": {
+      "audit": {
+        "archive_sha256": "cc31fd0fcc8206797c549353ddb4b57486cdf0fd4ef87fb2b2c9a48082faf787",
+        "widths": [
+          31,
+          35
+        ],
+        "origination_n": 50000,
+        "target_entry_n": 33443,
+        "eligible_age0_n": 32187,
+        "included_n": 32186,
+        "end_of_file_month": "202606",
+        "excluded_reasons": {
+          "no_complete_observation": 1
+        },
+        "events": {
+          "0": 27752,
+          "2": 3906,
+          "1": 528
+        }
+      },
+      "meets_criteria": false,
+      "frozen_sha256": "fc0f1cfea00e772b8788446eb966a2397ba5a4dfcf1581639bce9ebd27c54b7a"
+    }
+  },
+  "2022": {
+    "frozen": {
+      "test_vintage": 2022,
+      "report_cap": "2022-05",
+      "model_sha256": "88faac3314d0bea721193380562d4878b49bea0c3ffafb7cab938fd89b2a562c",
+      "protocol_sha256": "4087f5bda433538ecea15c8208ce141ff95df530d673359cf75f4c92222a508e",
+      "runner_sha256": "630cff97b848410c97f5b0b9862d36c682404ac34cb873e479b4d5c2e442a387",
+      "loader_sha256": "57c7efa1b0b80e5c471dbd6f2d97ffa2e7d88081b291ece56331f2c04f85023f",
+      "anchors": {
+        "12": "3ad3bf700cd41df9b44dd0cff642bbbd2bfc9b87387a9080c51aee4c8ed8d558",
+        "24": "74ff0aa4b0997623960aa0e1f575ab2f168716fdb3304f347fd6e3a10fdadb8d",
+        "36": "5304f24bcb3208e2533f1671747d7564b9a43df4c750e827c06941468a6d1d34"
+      },
+      "variants": {
+        "rolling": {
+          "offsets": [
+            1.5887076708391024,
+            1.0656543303475838
+          ],
+          "anchors": [
+            {
+              "horizon": 12,
+              "n": 33249,
+              "observed": [
+                0.005087351361775726,
+                0.10319424303193252
+              ],
+              "raw": [
+                0.0009038709282492101,
+                0.0359165290927233
+              ],
+              "calibrated": [
+                0.0042128073183036316,
+                0.09987757204195413
+              ],
+              "def_events": 169,
+              "prepay_events": 3427
+            },
+            {
+              "horizon": 24,
+              "n": 30647,
+              "observed": [
+                0.044404561977073,
+                0.4922145221929534
+              ],
+              "raw": [
+                0.006164993713368251,
+                0.14140251991234667
+              ],
+              "calibrated": [
+                0.02536725879894245,
+                0.3489725205976923
+              ],
+              "def_events": 1359,
+              "prepay_events": 15061
+            },
+            {
+              "horizon": 36,
+              "n": 29486,
+              "observed": [
+                0.04569554456235699,
+                0.6687252795712177
+              ],
+              "raw": [
+                0.011233549346894703,
+                0.3154644501668374
+              ],
+              "calibrated": [
+                0.037137968184142355,
+                0.6451396328207042
+              ],
+              "def_events": 1345,
+              "prepay_events": 19685
+            }
+          ],
+          "objective_before": 2.6216917864253246,
+          "objective_after": 0.49456495162896963
+        },
+        "mature": {
+          "offsets": [
+            0.7774204550726829,
+            0.7658730333389804
+          ],
+          "anchors": [
+            {
+              "horizon": 12,
+              "n": 29486,
+              "observed": [
+                0.002139479851240607,
+                0.1473461301161329
+              ],
+              "raw": [
+                0.002142675158821566,
+                0.07499198253516311
+              ],
+              "calibrated": [
+                0.004421580677829157,
+                0.1534210927486742
+              ],
+              "def_events": 63,
+              "prepay_events": 4339
+            },
+            {
+              "horizon": 24,
+              "n": 29486,
+              "observed": [
+                0.035264671976192756,
+                0.4613244572936812
+              ],
+              "raw": [
+                0.0061662870696518116,
+                0.18828448842947537
+              ],
+              "calibrated": [
+                0.011724193450049812,
+                0.35765283841928125
+              ],
+              "def_events": 1038,
+              "prepay_events": 13581
+            },
+            {
+              "horizon": 36,
+              "n": 29486,
+              "observed": [
+                0.04569554456235699,
+                0.6687252795712177
+              ],
+              "raw": [
+                0.011233549346894703,
+                0.3154644501668374
+              ],
+              "calibrated": [
+                0.019317704993857397,
+                0.5486225173913525
+              ],
+              "def_events": 1345,
+              "prepay_events": 19685
+            }
+          ],
+          "objective_before": 1.3060580585323156,
+          "objective_after": 0.5813925653762229
+        }
+      },
+      "holdout_rows_read_before_freeze": 0
+    },
+    "evaluation": {
+      "audit": {
+        "archive_sha256": "53055dcb1f49bde3263ec371d5051b4ad1ca7fb8c102a4a12279178da4c10bb1",
+        "widths": [
+          31,
+          35
+        ],
+        "origination_n": 50000,
+        "target_entry_n": 32995,
+        "eligible_age0_n": 31696,
+        "included_n": 31694,
+        "end_of_file_month": "202606",
+        "excluded_reasons": {
+          "no_complete_observation": 2
+        },
+        "events": {
+          "0": 25143,
+          "2": 5569,
+          "1": 982
+        }
+      },
+      "meets_criteria": false,
+      "frozen_sha256": "14c5ef488e48f8ad862c43c3cd4d1e61c143e813f43503ebd160a845689a864b"
+    }
+  }
+}

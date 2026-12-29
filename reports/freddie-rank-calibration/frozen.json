@@ -1,0 +1,243 @@
+{
+  "fits": {
+    "6": {
+      "horizon": 6,
+      "fit_n": 15772,
+      "guard_n": 8840,
+      "guard_start": "2024-11-01",
+      "offsets_raw": [
+        -0.31119823933367363,
+        0.1289654129509235
+      ],
+      "shrinkage": 0.0,
+      "offsets_applied": [
+        -0.0,
+        0.0
+      ],
+      "historic_guard_raw": {
+        "1": {
+          "observed": 0.0013575826133680787,
+          "predicted": 0.0017948660265769566,
+          "brier": 0.0013569040912791378,
+          "auc": 0.6779085181670651,
+          "events": 12
+        },
+        "2": {
+          "observed": 0.016744878319825574,
+          "predicted": 0.020505376495773678,
+          "brier": 0.01622310565836956,
+          "auc": 0.7495475392132022,
+          "events": 148
+        }
+      },
+      "attempts": [
+        {
+          "shrinkage": 1.0,
+          "passed": false,
+          "metrics": {
+            "1": {
+              "observed": 0.0013575826133680787,
+              "predicted": 0.0013161373999341348,
+              "brier": 0.0013558184942720636,
+              "auc": 0.6779085181670651,
+              "events": 12
+            },
+            "2": {
+              "observed": 0.016744878319825574,
+              "predicted": 0.02325198315152351,
+              "brier": 0.01623714259348143,
+              "auc": 0.749524221643755,
+              "events": 148
+            }
+          }
+        },
+        {
+          "shrinkage": 0.5,
+          "passed": false,
+          "metrics": {
+            "1": {
+              "observed": 0.0013575826133680787,
+              "predicted": 0.0015370318342039805,
+              "brier": 0.0013562053378081424,
+              "auc": 0.6779085181670651,
+              "events": 12
+            },
+            "2": {
+              "observed": 0.016744878319825574,
+              "predicted": 0.021837115447965145,
+              "brier": 0.016227474606377242,
+              "auc": 0.7495374379519192,
+              "events": 148
+            }
+          }
+        },
+        {
+          "shrinkage": 0.25,
+          "passed": false,
+          "metrics": {
+            "1": {
+              "observed": 0.0013575826133680787,
+              "predicted": 0.0016609701366521162,
+              "brier": 0.0013565080115451502,
+              "auc": 0.6779085181670651,
+              "events": 12
+            },
+            "2": {
+              "observed": 0.016744878319825574,
+              "predicted": 0.02116115217337977,
+              "brier": 0.016224683063596358,
+              "auc": 0.7495389871492858,
+              "events": 148
+            }
+          }
+        }
+      ],
+      "base_rates": [
+        0.0013957027793399927,
+        0.032537226758925925
+      ],
+      "audit": {
+        "archive_sha256": "757aa308feb66d4dd00061241cde08734f4a17d7daf3a96858e1ab8098d1bae4",
+        "widths": [
+          31,
+          35
+        ],
+        "origination_n": 50000,
+        "target_entry_n": 25769,
+        "eligible_age0_n": 24613,
+        "included_n": 24612,
+        "end_of_file_month": "202606",
+        "excluded_reasons": {
+          "no_complete_observation": 1
+        },
+        "events": {
+          "0": 23917,
+          "2": 661,
+          "1": 34
+        }
+      }
+    },
+    "12": {
+      "horizon": 12,
+      "fit_n": 7308,
+      "guard_n": 8941,
+      "guard_start": "2024-05-01",
+      "offsets_raw": [
+        0.019052145206307106,
+        0.22764944214069446
+      ],
+      "shrinkage": 0.0,
+      "offsets_applied": [
+        0.0,
+        0.0
+      ],
+      "historic_guard_raw": {
+        "1": {
+          "observed": 0.005721064292056209,
+          "predicted": 0.006505620892379673,
+          "brier": 0.005639885152445496,
+          "auc": 0.7659086072054825,
+          "events": 51
+        },
+        "2": {
+          "observed": 0.08252397306229467,
+          "predicted": 0.05925413129780021,
+          "brier": 0.07417871815767499,
+          "auc": 0.6858054907851505,
+          "events": 736
+        }
+      },
+      "attempts": [
+        {
+          "shrinkage": 1.0,
+          "passed": false,
+          "metrics": {
+            "1": {
+              "observed": 0.005721064292056209,
+              "predicted": 0.006628721555019817,
+              "brier": 0.005640337012786713,
+              "auc": 0.7659086072054825,
+              "events": 51
+            },
+            "2": {
+              "observed": 0.08252397306229467,
+              "predicted": 0.07302256944239964,
+              "brier": 0.07350223637033573,
+              "auc": 0.685799990846864,
+              "events": 736
+            }
+          }
+        },
+        {
+          "shrinkage": 0.5,
+          "passed": false,
+          "metrics": {
+            "1": {
+              "observed": 0.005721064292056209,
+              "predicted": 0.006566887401459992,
+              "brier": 0.005640100999674398,
+              "auc": 0.7659086072054825,
+              "events": 51
+            },
+            "2": {
+              "observed": 0.08252397306229467,
+              "predicted": 0.06581006757020727,
+              "brier": 0.07379897796568999,
+              "auc": 0.6858018186100358,
+              "events": 736
+            }
+          }
+        },
+        {
+          "shrinkage": 0.25,
+          "passed": false,
+          "metrics": {
+            "1": {
+              "observed": 0.005721064292056209,
+              "predicted": 0.006536183507617558,
+              "brier": 0.005639990587030646,
+              "auc": 0.7659086072054825,
+              "events": 51
+            },
+            "2": {
+              "observed": 0.08252397306229467,
+              "predicted": 0.06245314895214409,
+              "brier": 0.0739802731769899,
+              "auc": 0.6858083107509567,
+              "events": 736
+            }
+          }
+        }
+      ],
+      "base_rates": [
+        0.0065873477503378365,
+        0.06886454062517035
+      ],
+      "audit": {
+        "archive_sha256": "757aa308feb66d4dd00061241cde08734f4a17d7daf3a96858e1ab8098d1bae4",
+        "widths": [
+          31,
+          35
+        ],
+        "origination_n": 50000,
+        "target_entry_n": 16779,
+        "eligible_age0_n": 16250,
+        "included_n": 16249,
+        "end_of_file_month": "202606",
+        "excluded_reasons": {
+          "no_complete_observation": 1
+        },
+        "events": {
+          "0": 14912,
+          "2": 1238,
+          "1": 99
+        }
+      }
+    }
+  },
+  "model_sha256": "e910a629a3d753dd3870a6f56b172e32d76e2a105d633545ebc1dcd8e5034541",
+  "protocol_sha256": "a8064e8dcc43d7aaeabb59a164a3a7995af0895a722eedc0749c8a7c12a6bf6f",
+  "runner_sha256": "3bf1c67505e71624e99d8897e74c2e8273de127f513b010cbbe599ad3bf93378",
+  "loader_sha256": "9db7ca28909ee07cd26b5c02fb9daf84395922bc494dc7e1a7a7ce4eae41b73f",
+  "test_outcomes_read_before_freeze": false
+}

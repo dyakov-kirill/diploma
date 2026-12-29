@@ -1,0 +1,68 @@
+{
+  "test_vintage": 2024,
+  "report_cap": "2024-05",
+  "calibration_vintage": 2022,
+  "cal_n": 24142,
+  "guard_n": 7552,
+  "guard_start": "2023-01-01",
+  "candidate_offset": 1.2,
+  "applied_offset": 1.2,
+  "cal_observed": 0.007433673167483812,
+  "historical_guard_raw": {
+    "1": {
+      "observed": 0.007696801425467238,
+      "predicted": 0.0003019314189959157,
+      "brier": 0.007691992557704452,
+      "auc": 0.544322010376128,
+      "events": 58
+    },
+    "2": {
+      "observed": 0.05796029394526718,
+      "predicted": 0.04166793973306006,
+      "brier": 0.05617116283541335,
+      "auc": 0.3546157418337621,
+      "events": 437
+    }
+  },
+  "historical_guard_candidate": {
+    "1": {
+      "observed": 0.007696801425467238,
+      "predicted": 0.000999228447110285,
+      "brier": 0.007683826456172727,
+      "auc": 0.5443243154593319,
+      "events": 58
+    },
+    "2": {
+      "observed": 0.05796029394526718,
+      "predicted": 0.04166793973306006,
+      "brier": 0.05617116283541335,
+      "auc": 0.3546157418337621,
+      "events": 437
+    }
+  },
+  "model_sha256": "88faac3314d0bea721193380562d4878b49bea0c3ffafb7cab938fd89b2a562c",
+  "protocol_sha256": "ce5f80c772c69a2679dbbbd4d21b7cb035a6d5df4f54dd3921e9d8172009e4a7",
+  "runner_sha256": "c8b8e1d4454749847e605bb265f810fc14b3ab42785e6c2fc981f4bd0627929b",
+  "loader_sha256": "9db7ca28909ee07cd26b5c02fb9daf84395922bc494dc7e1a7a7ce4eae41b73f",
+  "calibration_history": {
+    "archive_sha256": "53055dcb1f49bde3263ec371d5051b4ad1ca7fb8c102a4a12279178da4c10bb1",
+    "widths": [
+      31,
+      35
+    ],
+    "origination_n": 50000,
+    "target_entry_n": 32995,
+    "eligible_age0_n": 31696,
+    "included_n": 31694,
+    "end_of_file_month": "202606",
+    "excluded_reasons": {
+      "no_complete_observation": 2
+    },
+    "events": {
+      "0": 30109,
+      "2": 1348,
+      "1": 237
+    }
+  },
+  "test_data_read_before_freeze": 0
+}

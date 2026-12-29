@@ -1,0 +1,24 @@
+{
+  "audit": {
+    "archive_sha256": "cc31fd0fcc8206797c549353ddb4b57486cdf0fd4ef87fb2b2c9a48082faf787",
+    "widths": [
+      31,
+      35
+    ],
+    "origination_n": 50000,
+    "target_entry_n": 33443,
+    "eligible_age0_n": 32187,
+    "included_n": 32186,
+    "end_of_file_month": "202606",
+    "excluded_reasons": {
+      "no_complete_observation": 1
+    },
+    "events": {
+      "0": 27752,
+      "2": 3906,
+      "1": 528
+    }
+  },
+  "meets_criteria": false,
+  "frozen_sha256": "fc0f1cfea00e772b8788446eb966a2397ba5a4dfcf1581639bce9ebd27c54b7a"
+}

@@ -1,0 +1,92 @@
+{
+  "fingerprint": {
+    "freddie-tree-comparison/PROTOCOL.md": "3d07d188b58bf511bd215d184eb4979ecc03f217b95096fc92c0a27cedea41c5",
+    "freddie-tree-comparison/alternatives.py": "ac49c0c33095f21489630d9d710bf575a3035f761898d7bb8a3d32a8e053c27d",
+    "freddie-tree-comparison/study.py": "a18ae10a267a04eb011ba80fb86a11f2669726e7218bd812e725dc47f0638f14",
+    "freddie-refinance-spread/experiment.py": "0a9ab90d8304a8db5f83a43c5f6c468d9975aa2336e0f43b1af279a6992d7612",
+    "freddie-refinance-spread/frozen/receipt.json": "e34ae598f32099ce14dca84b76ac05261a7fc8d4a6447d7f1335aa7e8a8883d2",
+    "freddie-rank-calibration/rank_calibration.py": "3bf1c67505e71624e99d8897e74c2e8273de127f513b010cbbe599ad3bf93378",
+    "freddie-recalibration/calendar_loader.py": "9db7ca28909ee07cd26b5c02fb9daf84395922bc494dc7e1a7a7ce4eae41b73f"
+  },
+  "fit": {
+    "boost": "050834d603f3a3eea3c2f9554583ea271005bdbe040c5ac7cfcc83a95d18d302",
+    "logit": "2ee8d06247a12407cf4680a7018765bdfa9586ae9c577f72c2ef2e7743b6b292"
+  },
+  "boost_validation": [
+    [
+      0.03556710178901072,
+      [
+        7,
+        40
+      ]
+    ],
+    [
+      0.03552009130000642,
+      [
+        7,
+        80
+      ]
+    ],
+    [
+      0.035522860522735226,
+      [
+        7,
+        120
+      ]
+    ],
+    [
+      0.03556074293977225,
+      [
+        15,
+        40
+      ]
+    ],
+    [
+      0.0355784660319025,
+      [
+        15,
+        80
+      ]
+    ],
+    [
+      0.03559332355922986,
+      [
+        15,
+        120
+      ]
+    ]
+  ],
+  "logit_validation": [
+    [
+      0.03616055513507152,
+      0.03
+    ],
+    [
+      0.03612654697935354,
+      0.3
+    ],
+    [
+      0.03612536954959349,
+      3.0
+    ]
+  ],
+  "boost_chosen": [
+    7,
+    80
+  ],
+  "logit_chosen": 3.0,
+  "train": {
+    "n": 106359,
+    "default": 211,
+    "prepay": 2180,
+    "start": "2022-01-01",
+    "end": "2024-03-01"
+  },
+  "val": {
+    "n": 13109,
+    "default": 18,
+    "prepay": 446,
+    "start": "2024-04-01",
+    "end": "2024-06-01"
+  }
+}

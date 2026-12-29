@@ -1,0 +1,35 @@
+{
+  "provenance": {
+    "budget": 50000,
+    "archive_size": 55817888,
+    "archive_mtime_ns": 1796928518545289943,
+    "loader_sha256": "3df04c7deb0935b38402a0dbb35dfea5a5955bd6a0cae8ceb863781792bd2c0e"
+  },
+  "vintage": 2011,
+  "origination_rows": 50000,
+  "performance_rows": 3645574,
+  "sampled": 50000,
+  "matched": 50000,
+  "age_zero_eligible": 44382,
+  "complete_entry": 44382,
+  "included": 44375,
+  "events": {
+    "0": 28808,
+    "2": 15131,
+    "1": 436
+  },
+  "censor_reasons": {
+    "administrative": 28712,
+    "other_closure": 96
+  },
+  "excluded": {
+    "conflicting_events": 7
+  },
+  "median_duration": 36.0,
+  "high_ltv_included": 1302,
+  "missing": {
+    "fico": 0,
+    "ltv": 2,
+    "rate": 0
+  }
+}

@@ -1,0 +1,42 @@
+{
+  "train": {
+    "n": 106359,
+    "default": 211,
+    "prepay": 2180,
+    "start": "2022-01-01",
+    "end": "2024-03-01"
+  },
+  "val": {
+    "n": 13109,
+    "default": 18,
+    "prepay": 446,
+    "start": "2024-04-01",
+    "end": "2024-06-01"
+  },
+  "fit": {
+    "candidate-42.pkl": {
+      "epochs": 28,
+      "validation_loss": 0.21029865387984878,
+      "sha256": "a982576b4f27c9b9fa31cc1cf28979959e3e6316e9bacaac8f480e444fb6918b"
+    },
+    "candidate-91.pkl": {
+      "epochs": 30,
+      "validation_loss": 0.21068576315427975,
+      "sha256": "678de23783ffbeb8b2fc52b5247f96200027d62785282c9104d7cab38cf4500a"
+    },
+    "candidate-172.pkl": {
+      "epochs": 22,
+      "validation_loss": 0.21089317513254252,
+      "sha256": "b2b7f5af737a4a6d0499dcdcf94e491524c943da1b587ff21c955f0047e38e15"
+    }
+  },
+  "fingerprints": {
+    "freddie-product-features/PROTOCOL.md": "2eed194c05a454a871a336419bb4aa68f628cafa93b7f92d4dc459bfe978cdb8",
+    "freddie-product-features/products.py": "10f687f87304eb1348ae5d892cab52a8d64dcffcec2aed86d591ff92114e6f18",
+    "freddie-product-features/study.py": "9851081770a213a4f5bf3bec3e1d10e301d0befb2d8f2e86a5e540e15f51066e",
+    "freddie-refinance-spread/experiment.py": "0a9ab90d8304a8db5f83a43c5f6c468d9975aa2336e0f43b1af279a6992d7612",
+    "freddie-refinance-spread/frozen/receipt.json": "e34ae598f32099ce14dca84b76ac05261a7fc8d4a6447d7f1335aa7e8a8883d2",
+    "freddie-rank-calibration/rank_calibration.py": "3bf1c67505e71624e99d8897e74c2e8273de127f513b010cbbe599ad3bf93378",
+    "freddie-recalibration/calendar_loader.py": "9db7ca28909ee07cd26b5c02fb9daf84395922bc494dc7e1a7a7ce4eae41b73f"
+  }
+}

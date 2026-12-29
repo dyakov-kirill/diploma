@@ -1,0 +1,70 @@
+{
+  "fits": {
+    "baseline": {
+      "seconds": 0.52,
+      "loss_first": 29.230687896819944,
+      "loss_min": 2.269577349544732,
+      "loss_last": 2.269577349544732,
+      "epochs_recorded": 2,
+      "optimization_status": "CONVERGENCE: REL_REDUCTION_OF_F_<=_FACTR*EPSMCH"
+    },
+    "mlp": {
+      "seconds": 6.46,
+      "loss_first": 5.344242130933226,
+      "loss_min": 1.936530822606597,
+      "loss_last": 1.9368007718222044,
+      "epochs_recorded": 45,
+      "optimization_status": null
+    }
+  },
+  "adapters": {
+    "baseline": {
+      "fixed": {
+        "status": "rare_events",
+        "counts": [
+          0,
+          17
+        ],
+        "delta": [
+          -0.03708417361882258,
+          -0.07610417968782895
+        ]
+      },
+      "adaptive": {
+        "status": "rare_events",
+        "counts": [
+          0,
+          17
+        ],
+        "delta": [
+          -0.003483438287408719,
+          -0.05043751565570542
+        ]
+      }
+    },
+    "mlp": {
+      "fixed": {
+        "status": "rare_events",
+        "counts": [
+          0,
+          17
+        ],
+        "delta": [
+          -0.0012087364918671926,
+          -0.000885212089843066
+        ]
+      },
+      "adaptive": {
+        "status": "rare_events",
+        "counts": [
+          0,
+          17
+        ],
+        "delta": [
+          -0.00011205706814643741,
+          -0.0005730000062146988
+        ]
+      }
+    }
+  }
+}
